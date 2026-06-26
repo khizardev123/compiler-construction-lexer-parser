@@ -1,0 +1,5 @@
+// EXPECT: FAIL at PHASE 1 (Lexer)
+// Block comment never closed
+
+int x = 1;
+/* this comment never ends

@@ -1,0 +1,14 @@
+# Build outputs
+compiler_project/compiler
+compiler_project/compiler.exe
+*.o
+*.obj
+*.out
+
+# IDE (optional — uncomment to exclude)
+# compiler_project/.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store

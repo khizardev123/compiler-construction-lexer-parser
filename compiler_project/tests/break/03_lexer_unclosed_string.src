@@ -1,0 +1,4 @@
+// EXPECT: FAIL at PHASE 1 (Lexer)
+// Unterminated string literal
+
+string msg = "hello world;

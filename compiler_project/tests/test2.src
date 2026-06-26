@@ -1,0 +1,19 @@
+// Test 2: Control flow
+void main() {
+    int i = 0;
+
+    while (i < 5) {
+        print(i);
+        i = i + 1;
+    }
+
+    if (i == 5) {
+        print(100);
+    } else {
+        print(0);
+    }
+
+    for (int j = 0; j < 3; j = j + 1) {
+        print(j);
+    }
+}

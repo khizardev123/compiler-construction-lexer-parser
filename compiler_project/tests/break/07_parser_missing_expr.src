@@ -1,0 +1,4 @@
+// EXPECT: FAIL at PHASE 2 (Parser)
+// Missing expression after =
+
+int x = ;

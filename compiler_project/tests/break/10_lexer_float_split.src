@@ -1,0 +1,4 @@
+// EXPECT: PARTIAL — lexer emits INT(3) + DOT; parser likely fails on stray '.'
+// Float edge case: trailing dot without digits
+
+float x = 3.;

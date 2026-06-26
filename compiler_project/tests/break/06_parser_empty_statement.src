@@ -1,0 +1,5 @@
+// EXPECT: FAIL at PHASE 2 (Parser)
+// Lone semicolon — empty statement not in grammar
+
+int a = 5;
+;

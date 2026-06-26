@@ -1,0 +1,4 @@
+// EXPECT: FAIL at PHASE 2 (Parser)
+// return not allowed at global scope
+
+return 1;

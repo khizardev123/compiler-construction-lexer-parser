@@ -1,0 +1,5 @@
+// EXPECT: FAIL at PHASE 2 (Parser)
+// Missing semicolon after variable declaration
+
+int a = 5
+int b = 10;

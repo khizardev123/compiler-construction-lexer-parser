@@ -1,0 +1,5 @@
+// EXPECT: PASS parse, FAIL at PHASE 3 (Semantic)
+// Undeclared variable used in expression
+
+int a = 5;
+print(undefined_var);

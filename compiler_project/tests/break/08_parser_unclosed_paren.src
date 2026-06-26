@@ -1,0 +1,7 @@
+// EXPECT: FAIL at PHASE 2 (Parser)
+// Missing closing parenthesis in if condition
+
+int a = 5;
+if (a > 2 {
+    a = a + 1;
+}

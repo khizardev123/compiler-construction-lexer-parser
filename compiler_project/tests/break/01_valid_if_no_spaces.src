@@ -1,0 +1,7 @@
+// EXPECT: PASS (lexer + parser + semantic)
+// Demo: C-style spacing — no spaces after if or before {
+
+int a = 5;
+if(a > 2){
+   a = a + 1;
+}

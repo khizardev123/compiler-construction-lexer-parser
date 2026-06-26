@@ -1,0 +1,4 @@
+// EXPECT: PASS — AST should show 1 + (2 * 3), not (1 + 2) * 3
+
+int result = 1 + 2 * 3;
+print(result);

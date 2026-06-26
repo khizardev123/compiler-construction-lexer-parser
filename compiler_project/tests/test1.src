@@ -1,0 +1,12 @@
+// Test 1: Basic arithmetic and variables
+int x = 5;
+int y = 10;
+int sum = x + y;
+print(sum);
+
+float pi = 3.14;
+float area = pi * 2.0;
+print(area);
+
+string msg = "Compiler works!";
+print(msg);

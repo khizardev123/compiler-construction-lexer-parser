@@ -1,0 +1,5 @@
+// EXPECT: FAIL at PHASE 1 (Lexer)
+// Illegal character @ should be rejected
+
+int x = 5;
+int y = @bad;
